@@ -94,6 +94,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0199-binary-tree-right-side-view](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0226-invert-binary-tree/) | Easy |
+| [0279-perfect-squares](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0279-perfect-squares/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 ## Stack
@@ -181,6 +182,7 @@
 | ------- | ------- |
 | [0062-unique-paths](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0070-climbing-stairs/) | Easy |
+| [0279-perfect-squares](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0279-perfect-squares/) | Medium |
 | [0509-fibonacci-number](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0509-fibonacci-number/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0973-k-closest-points-to-origin/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -199,6 +201,7 @@
 | [0064-minimum-path-sum](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0064-minimum-path-sum/) | Medium |
 | [0070-climbing-stairs](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0070-climbing-stairs/) | Easy |
 | [0198-house-robber](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0198-house-robber/) | Medium |
+| [0279-perfect-squares](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0279-perfect-squares/) | Medium |
 | [0509-fibonacci-number](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0509-fibonacci-number/) | Easy |
 | [0746-min-cost-climbing-stairs](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/1137-n-th-tribonacci-number/) | Easy |
@@ -220,4 +223,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0064-minimum-path-sum](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0064-minimum-path-sum/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0279-perfect-squares/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/Hellomanishraj1/Leetcode-Tracker/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
